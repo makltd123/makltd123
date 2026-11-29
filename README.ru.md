@@ -2,7 +2,7 @@
 
 [English](README.md) | **Русский**
 
-RAG-ассистенты, поиск по смыслу и оценка качества LLM. Для бизнеса: ассистенты по документам компании, боты поддержки и поиск — услуги и цены на [сайте](https://fedor.alqira.ru), а также [Telegram](https://t.me/makltd2).
+Проверяю ИИ-ботов и агентов до того, как они ошибутся у ваших клиентов: качество ответов на ваших вопросах, устойчивость к prompt injection и утечкам данных, деградация после обновления модели или базы знаний. Услуги и образец отчёта — [сайте](https://fedor.alqira.ru),, написать — [Telegram](https://t.me/makltd2).
 
 ## Как я работаю
 
@@ -42,4 +42,4 @@ Python · PyTorch · transformers · sentence-transformers · LoRA · FastAPI ·
 
 ## Контакты
 
-Telegram [@makltd2](https://t.me/makltd2) · Почта makltd123@mail.ru
+Telegram [@makltd2](https://t.me/compas26) · Почта makltd123@mail.ru
