@@ -2,7 +2,7 @@
 
 **English** | [Русский](README.ru.md)
 
-RAG assistants, semantic search and LLM evaluation. For businesses: assistants over company documents, support bots and search — services and prices on [my website](https://fedor.alqira.ru), or write on [Telegram](https://t.me/makltd2).
+I test AI bots and agents before they fail in front of customers: answer quality on your own questions, prompt injection and data leaks, degradation after model or knowledge-base updates. Services and a sample report on my [my website](https://fedor.alqira.ru), or write on [Telegram](https://t.me/compas26).
 
 ## How I work
 
