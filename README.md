@@ -42,4 +42,4 @@ Python · PyTorch · transformers · sentence-transformers · LoRA · FastAPI ·
 
 ## Contacts
 
-Telegram [@makltd2](https://t.me/compas26) · Email makltd123@mail.ru
+Telegram [@compas26](https://t.me/compas26) · Email makltd123@mail.ru
